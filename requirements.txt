@@ -1,0 +1,31 @@
+# ============================================
+# Medical Diagnosis Chatbot - Python Dependencies
+# ============================================
+# Simplified - let pip resolve compatible versions
+
+# Core Framework
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pydantic-settings
+
+# LangChain & LangGraph
+langchain
+langchain-openai
+langchain-community
+langgraph
+
+# Vector Database
+chromadb
+
+# PDF Processing
+pypdf
+
+# OpenAI
+openai
+
+# Utilities
+python-multipart
+tiktoken
+httpx

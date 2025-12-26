@@ -1,0 +1,29 @@
+# ============================================
+# Medical Diagnosis Chatbot - Python Dependencies
+# ============================================
+
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LangChain & LangGraph
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+langgraph==0.0.20
+
+# Vector Database
+chromadb==0.4.22
+
+# PDF Processing
+pypdf==3.17.4
+
+# OpenAI
+openai==1.8.0
+
+# Utilities
+python-multipart==0.0.6
+tiktoken==0.5.2

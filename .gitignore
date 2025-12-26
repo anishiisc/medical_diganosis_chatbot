@@ -1,0 +1,23 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+.next/
+package-lock.json
+
+# Data
+data/chroma_db/
+data/chat_history/
+
+# PDFs in pdfs folder
+pdfs/*.pdf
+
+# System
+.DS_Store
